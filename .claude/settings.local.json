@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmake -S . -B build -G \"Visual Studio 17 2022\" -A x64)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(where cmake *)",
+      "Bash(where cl *)",
+      "Bash(where g++)",
+      "Read(//c/Program Files/Microsoft Visual Studio/**)",
+      "PowerShell(winget install *)",
+      "PowerShell($scopeVC = \"C:\\\\Program Files\\\\Microsoft Visual Studio\\\\2022\\\\Community\\\\SDK\\\\ScopeCppSDK\\\\vc15\\\\VC\\\\include\")",
+      "PowerShell(Get-Content *)",
+      "Bash(cmake --build .)",
+      "PowerShell(Get-Command *)",
+      "PowerShell($env:PATH -split ';' | Where-Object { $_ -ne '' } | Sort-Object)",
+      "PowerShell(& \"C:\\\\Program Files\\\\CMake\\\\bin\\\\cmake.exe\" --build C:\\\\Users\\\\stadmin\\\\Desktop\\\\Build\\\\build 2>&1 | Select-Object -First 150)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(& \"C:\\\\Program Files\\\\CMake\\\\bin\\\\cmake.exe\" --build C:\\\\Users\\\\stadmin\\\\Desktop\\\\Build\\\\build --config Release 2>&1)",
+      "Bash(cmake .. -G \"Visual Studio 17 2022\" -A x64)",
+      "Bash(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\stadmin\\\\Desktop\\\\Build\\\\tools\")",
+      "Bash(Out-Null)",
+      "PowerShell(New-Item *)"
+    ]
+  }
+}

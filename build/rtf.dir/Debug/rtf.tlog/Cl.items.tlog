@@ -1,0 +1,13 @@
+C:\Users\stadmin\Desktop\Build\src\core\thread_pool.cpp;C:\Users\stadmin\Desktop\Build\build\rtf.dir\Debug\thread_pool.obj
+C:\Users\stadmin\Desktop\Build\src\net\socket.cpp;C:\Users\stadmin\Desktop\Build\build\rtf.dir\Debug\socket.obj
+C:\Users\stadmin\Desktop\Build\src\net\connection.cpp;C:\Users\stadmin\Desktop\Build\build\rtf.dir\Debug\connection.obj
+C:\Users\stadmin\Desktop\Build\src\net\server.cpp;C:\Users\stadmin\Desktop\Build\build\rtf.dir\Debug\server.obj
+C:\Users\stadmin\Desktop\Build\src\protocol\message.cpp;C:\Users\stadmin\Desktop\Build\build\rtf.dir\Debug\message.obj
+C:\Users\stadmin\Desktop\Build\src\protocol\serializer.cpp;C:\Users\stadmin\Desktop\Build\build\rtf.dir\Debug\serializer.obj
+C:\Users\stadmin\Desktop\Build\src\routing\router.cpp;C:\Users\stadmin\Desktop\Build\build\rtf.dir\Debug\router.obj
+C:\Users\stadmin\Desktop\Build\src\room\room_manager.cpp;C:\Users\stadmin\Desktop\Build\build\rtf.dir\Debug\room_manager.obj
+C:\Users\stadmin\Desktop\Build\src\http\json.cpp;C:\Users\stadmin\Desktop\Build\build\rtf.dir\Debug\json.obj
+C:\Users\stadmin\Desktop\Build\src\http\request.cpp;C:\Users\stadmin\Desktop\Build\build\rtf.dir\Debug\request.obj
+C:\Users\stadmin\Desktop\Build\src\http\response.cpp;C:\Users\stadmin\Desktop\Build\build\rtf.dir\Debug\response.obj
+C:\Users\stadmin\Desktop\Build\src\http\http_router.cpp;C:\Users\stadmin\Desktop\Build\build\rtf.dir\Debug\http_router.obj
+C:\Users\stadmin\Desktop\Build\src\http\http_server.cpp;C:\Users\stadmin\Desktop\Build\build\rtf.dir\Debug\http_server.obj

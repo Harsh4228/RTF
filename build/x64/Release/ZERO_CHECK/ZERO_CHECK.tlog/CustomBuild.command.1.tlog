@@ -1,0 +1,10 @@
+^C:\USERS\STADMIN\DESKTOP\BUILD\BUILD\CMAKEFILES\ED20C9BA4DC9BD85993F7A232E23BEC8\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/stadmin/Desktop/Build -BC:/Users/stadmin/Desktop/Build/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/stadmin/Desktop/Build/build/rtf.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

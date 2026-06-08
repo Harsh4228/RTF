@@ -1,0 +1,6 @@
+C:/Users/stadmin/Desktop/Build/build/CMakeFiles/rtf.dir
+C:/Users/stadmin/Desktop/Build/build/CMakeFiles/echo_server.dir
+C:/Users/stadmin/Desktop/Build/build/CMakeFiles/chat_room.dir
+C:/Users/stadmin/Desktop/Build/build/CMakeFiles/rest_api.dir
+C:/Users/stadmin/Desktop/Build/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/stadmin/Desktop/Build/build/CMakeFiles/ZERO_CHECK.dir
